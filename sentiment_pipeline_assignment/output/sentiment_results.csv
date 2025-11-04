@@ -1,0 +1,6 @@
+timestamp,text,cleaned_text,sentiment_scores,positive,negative,neutral,compound,sentiment_label
+2025-05-01 10:00:00,I love this product! It's absolutely fantastic.,love product absolutely fantastic,"{'neg': 0.0, 'neu': 0.198, 'pos': 0.802, 'compound': 0.8439}",0.802,0.0,0.198,0.8439,positive
+2025-05-01 10:05:00,Not what I expected. Pretty disappointed.,not expected pretty disappointed,"{'neg': 0.366, 'neu': 0.278, 'pos': 0.356, 'compound': -0.0191}",0.356,0.366,0.278,-0.0191,neutral
+2025-05-01 10:10:00,"It's okay, does the job. Nothing special though.",okay job nothing special though,"{'neg': 0.315, 'neu': 0.419, 'pos': 0.265, 'compound': -0.092}",0.265,0.315,0.419,-0.092,negative
+2025-05-01 10:15:00,Terrible experience. Would not recommend!,terrible experience would not recommend,"{'neg': 0.635, 'neu': 0.365, 'pos': 0.0, 'compound': -0.6381}",0.0,0.635,0.365,-0.6381,negative
+2025-05-01 10:20:00,Absolutely brilliant. Exceeded my expectations.,absolutely brilliant exceeded expectations,"{'neg': 0.0, 'neu': 0.423, 'pos': 0.577, 'compound': 0.624}",0.577,0.0,0.423,0.624,positive

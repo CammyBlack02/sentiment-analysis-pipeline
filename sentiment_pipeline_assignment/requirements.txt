@@ -1,0 +1,10 @@
+# These are the requirements for the sentiment analysis pipeline.
+
+# pandas is used to create and manipulate the dataframe.
+# matplotlib is used to create the visualizations.
+# nltk is used to tokenize and stopword removal.
+# vaderSentiment is used to analyze the sentiment of the text.
+pandas>=1.3.0
+matplotlib>=3.5.0
+nltk>=3.7.0
+vaderSentiment>=3.3.2
